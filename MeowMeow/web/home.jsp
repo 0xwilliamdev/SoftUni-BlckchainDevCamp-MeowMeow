@@ -9,8 +9,13 @@
 <html>
 <head>
     <title>MeowMeow</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
 </head>
 <body>
-zdr
+<h1>Welcome to MeowMeow</h1>
+<a href="./home.jsp">Home</a>
+<a href="cats/all.jsp">Cats for Adoption</a>
+<a href="cats/add.jsp">Add Cat</a>
+<a href="./about.jsp">About</a>
 </body>
 </html>
