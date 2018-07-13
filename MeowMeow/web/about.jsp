@@ -17,12 +17,12 @@
     <style type="text/css">
         <%@include file="assets/styles/style.css" %>
         <%@include file="assets/styles/about.css" %>
-        <%@include file="gadgets/normalize/normalize.css" %>
+        <%@include file="assets/styles/normalize.css" %>
     </style>
 </head>
 <header>
     <nav class="navbar navbar-expand-lg navbar-light bg-light">
-        <a class="navbar-brand" href="#">MeowMeow<span class="hearts">*</span></a>
+        <a class="navbar-brand" href="home">MeowMeow<span class="hearts">*</span></a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
