@@ -31,6 +31,17 @@
                 <li class="nav-item active">
                     <a class="nav-link" href="home">home</a>
                 </li>
+                <% if (session.getAttribute("username") == null) { %>
+                <li class="nav-item">
+                    <a class="nav-link" href="users/login">login</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="users/register">register</a>
+                </li>
+                <% } else { %>
+                <li class="nav-item">
+                    <a class="nav-link" href="users/logout">logout</a>
+                </li>
                 <li class="nav-item">
                     <a class="nav-link" href="cats/all">cats</a>
                 </li>
@@ -40,6 +51,7 @@
                 <li class="nav-item">
                     <a class="nav-link" href="about">about</a>
                 </li>
+                <% } %>
             </ul>
         </div>
     </nav>
